@@ -1,40 +1,40 @@
 {
     "ca-phe": {
         "ten": "Giá Cà Phê",
-        "ngay_cap_nhat": "06/12/2026",
+        "ngay_cap_nhat": "07/12/2026",
         "du_lieu": [
             {
                 "nhom": "cafe",
                 "ten": "Cà phê Tây Nguyên",
-                "gia": 72850,
+                "gia": 72350,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "cafe",
                 "ten": "Cà phê Đắk Nông",
-                "gia": 73500,
+                "gia": 73000,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "cafe",
                 "ten": "Cà phê Đắk Lắk",
-                "gia": 73300,
+                "gia": 72800,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "cafe",
                 "ten": "Cà phê Gia Lai",
-                "gia": 73300,
+                "gia": 72800,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "cafe",
                 "ten": "Cà phê Lâm Đồng",
-                "gia": 72200,
+                "gia": 71700,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
@@ -84,7 +84,7 @@
     },
     "ho-tieu": {
         "ten": "Giá Hồ Tiêu",
-        "ngay_cap_nhat": "06/12/2026",
+        "ngay_cap_nhat": "07/12/2026",
         "du_lieu": [
             {
                 "nhom": "tieu",
@@ -124,14 +124,14 @@
             {
                 "nhom": "quoc_te",
                 "ten": "Tiêu Đen Indonesia",
-                "gia": 6748,
+                "gia": 6821,
                 "don_vi": "USD/Tấn",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "quoc_te",
                 "ten": "Tiêu Đen Brazil ASTA 570",
-                "gia": 5400,
+                "gia": 5300,
                 "don_vi": "USD/Tấn",
                 "bien_dong": "equal"
             },
@@ -145,28 +145,28 @@
             {
                 "nhom": "quoc_te",
                 "ten": "Tiêu Đen Việt Nam 500 g/l",
-                "gia": 5700,
+                "gia": 5690,
                 "don_vi": "USD/Tấn",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "quoc_te",
                 "ten": "Tiêu Đen Việt Nam 550 g/l",
-                "gia": 5900,
+                "gia": 5740,
                 "don_vi": "USD/Tấn",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "quoc_te",
                 "ten": "Tiêu Trắng Indonesia",
-                "gia": 9184,
+                "gia": 9084,
                 "don_vi": "USD/Tấn",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "quoc_te",
                 "ten": "Tiêu Trắng Việt Nam",
-                "gia": 8300,
+                "gia": 8200,
                 "don_vi": "USD/Tấn",
                 "bien_dong": "equal"
             },
@@ -181,7 +181,7 @@
     },
     "hat-dieu": {
         "ten": "Giá Hạt Điều",
-        "ngay_cap_nhat": "06/12/2026",
+        "ngay_cap_nhat": "07/12/2026",
         "du_lieu": [
             {
                 "nhom": "dieu",
@@ -256,14 +256,14 @@
             {
                 "nhom": "quoc_te",
                 "ten": "Hạt điều nhân trắng W240",
-                "gia": 1165,
+                "gia": 799,
                 "don_vi": "USD/Tấn",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "quoc_te",
                 "ten": "Hạt điều nhân trắng W320",
-                "gia": 965,
+                "gia": 727,
                 "don_vi": "USD/Tấn",
                 "bien_dong": "equal"
             }
@@ -271,7 +271,7 @@
     },
     "cao-su": {
         "ten": "Giá Cao Su",
-        "ngay_cap_nhat": "06/12/2026",
+        "ngay_cap_nhat": "07/12/2026",
         "du_lieu": [
             {
                 "nhom": "cao_su",
@@ -333,7 +333,7 @@
     },
     "cacao": {
         "ten": "Giá Cacao",
-        "ngay_cap_nhat": "06/12/2026",
+        "ngay_cap_nhat": "07/12/2026",
         "du_lieu": [
             {
                 "nhom": "cacao",
@@ -381,7 +381,7 @@
     },
     "ot": {
         "ten": "Giá Ớt",
-        "ngay_cap_nhat": "06/12/2026",
+        "ngay_cap_nhat": "07/12/2026",
         "du_lieu": [
             {
                 "nhom": "ot",
@@ -443,7 +443,7 @@
     },
     "khoai-lang": {
         "ten": "Giá Khoai Lang",
-        "ngay_cap_nhat": "06/12/2026",
+        "ngay_cap_nhat": "07/12/2026",
         "du_lieu": [
             {
                 "nhom": "khoai_lang",
@@ -484,7 +484,7 @@
     },
     "macca": {
         "ten": "Giá Mắc Ca",
-        "ngay_cap_nhat": "06/12/2026",
+        "ngay_cap_nhat": "07/12/2026",
         "du_lieu": [
             {
                 "nhom": "macca",
@@ -609,7 +609,7 @@
     },
     "bo": {
         "ten": "Giá Bơ",
-        "ngay_cap_nhat": "06/12/2026",
+        "ngay_cap_nhat": "07/12/2026",
         "du_lieu": [
             {
                 "nhom": "bo",
@@ -650,26 +650,26 @@
     },
     "sau-rieng": {
         "ten": "Giá Sầu Riêng",
-        "ngay_cap_nhat": "06/12/2026",
+        "ngay_cap_nhat": "07/12/2026",
         "du_lieu": [
             {
                 "nhom": "sau_rieng",
                 "ten": "Sầu Thái loại A – ĐBSCL",
-                "gia": 137000,
+                "gia": 135000,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "sau_rieng",
                 "ten": "Sầu Thái loại B – ĐBSCL",
-                "gia": 110000,
+                "gia": 114000,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "sau_rieng",
                 "ten": "Sầu Thái loại C – ĐBSCL",
-                "gia": 55500,
+                "gia": 60500,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
@@ -690,7 +690,7 @@
             {
                 "nhom": "sau_rieng",
                 "ten": "Sầu riêng Thái dạt – ĐBSCL",
-                "gia": 46500,
+                "gia": 59000,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
@@ -704,14 +704,14 @@
             {
                 "nhom": "sau_rieng",
                 "ten": "Sầu riêng Ri6 loại A – ĐBSCL",
-                "gia": 74000,
+                "gia": 76500,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "sau_rieng",
                 "ten": "Sầu riêng Ri6 loại B – ĐBSCL",
-                "gia": 59000,
+                "gia": 59500,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
@@ -732,56 +732,56 @@
             {
                 "nhom": "sau_rieng",
                 "ten": "Sầu riêng Chuồng Bò loại A",
-                "gia": 65000,
+                "gia": 63500,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "sau_rieng",
                 "ten": "Sầu riêng Chuồng Bò loại B",
-                "gia": 50000,
+                "gia": 48500,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "sau_rieng",
                 "ten": "Sầu riêng Sáu Hữu",
-                "gia": 79000,
+                "gia": 80000,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "sau_rieng",
                 "ten": "Sầu riêng Sáu Hữu loại B",
-                "gia": 60000,
+                "gia": 65000,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "sau_rieng",
                 "ten": "Sầu riêng Musang King loại A",
-                "gia": 133000,
+                "gia": 132500,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "sau_rieng",
                 "ten": "Sầu riêng Musang King loại B",
-                "gia": 113000,
+                "gia": 112500,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "sau_rieng",
                 "ten": "Sầu riêng Black Thorn loại A",
-                "gia": 157500,
+                "gia": 160000,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "sau_rieng",
                 "ten": "Sầu riêng Black Thorn loại B",
-                "gia": 130000,
+                "gia": 140000,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
@@ -908,7 +908,7 @@
     },
     "gao": {
         "ten": "Giá Lúa Gạo",
-        "ngay_cap_nhat": "06/12/2026",
+        "ngay_cap_nhat": "07/12/2026",
         "du_lieu": [
             {
                 "nhom": "gao",
