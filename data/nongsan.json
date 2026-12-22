@@ -1,7 +1,7 @@
 {
     "ca-phe": {
         "ten": "Giá Cà Phê",
-        "ngay_cap_nhat": "21/12/2026",
+        "ngay_cap_nhat": "22/12/2026",
         "du_lieu": [
             {
                 "nhom": "cafe",
@@ -84,7 +84,7 @@
     },
     "ho-tieu": {
         "ten": "Giá Hồ Tiêu",
-        "ngay_cap_nhat": "21/12/2026",
+        "ngay_cap_nhat": "22/12/2026",
         "du_lieu": [
             {
                 "nhom": "tieu",
@@ -181,7 +181,7 @@
     },
     "hat-dieu": {
         "ten": "Giá Hạt Điều",
-        "ngay_cap_nhat": "21/12/2026",
+        "ngay_cap_nhat": "22/12/2026",
         "du_lieu": [
             {
                 "nhom": "dieu",
@@ -271,7 +271,7 @@
     },
     "cao-su": {
         "ten": "Giá Cao Su",
-        "ngay_cap_nhat": "21/12/2026",
+        "ngay_cap_nhat": "22/12/2026",
         "du_lieu": [
             {
                 "nhom": "cao_su",
@@ -333,7 +333,7 @@
     },
     "cacao": {
         "ten": "Giá Cacao",
-        "ngay_cap_nhat": "21/12/2026",
+        "ngay_cap_nhat": "22/12/2026",
         "du_lieu": [
             {
                 "nhom": "cacao",
