@@ -1,61 +1,61 @@
 {
     "ca-phe": {
         "ten": "Giá Cà Phê",
-        "ngay_cap_nhat": "24/12/2026",
+        "ngay_cap_nhat": "25/12/2026",
         "du_lieu": [
             {
                 "nhom": "cafe",
                 "ten": "Cà phê Tây Nguyên",
-                "gia": 73300,
+                "gia": 73650,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "cafe",
                 "ten": "Cà phê Đắk Lắk",
-                "gia": 73500,
+                "gia": 74000,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "cafe",
                 "ten": "Cà phê Gia Lai",
-                "gia": 73500,
-                "don_vi": "đ/kg",
-                "bien_dong": "equal"
-            },
-            {
-                "nhom": "cafe",
-                "ten": "Cà phê Đắk Nông",
                 "gia": 73800,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "cafe",
+                "ten": "Cà phê Đắk Nông",
+                "gia": 74000,
+                "don_vi": "đ/kg",
+                "bien_dong": "equal"
+            },
+            {
+                "nhom": "cafe",
                 "ten": "Cà phê Lâm Đồng",
-                "gia": 72800,
+                "gia": 73300,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "quoc_te",
                 "ten": "Cà phê Robusta kỳ hạn tháng 1/2027",
-                "gia": 2823,
+                "gia": 2828,
                 "don_vi": "USD/Tấn",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "quoc_te",
                 "ten": "Cà phê Robusta kỳ hạn tháng 3/2027",
-                "gia": 2840,
+                "gia": 2857,
                 "don_vi": "USD/Tấn",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "quoc_te",
                 "ten": "Cà phê Robusta kỳ hạn tháng 5/2027",
-                "gia": 2818,
+                "gia": 2835,
                 "don_vi": "USD/Tấn",
                 "bien_dong": "equal"
             },
@@ -69,14 +69,14 @@
             {
                 "nhom": "quoc_te",
                 "ten": "Cà phê Arabica kỳ hạn tháng 3/2027",
-                "gia": 28040,
+                "gia": 29545,
                 "don_vi": "US Cent/lb",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "quoc_te",
                 "ten": "Cà phê Arabica kỳ hạn tháng 5/2027",
-                "gia": 27225,
+                "gia": 28570,
                 "don_vi": "US Cent/lb",
                 "bien_dong": "equal"
             }
@@ -84,12 +84,12 @@
     },
     "ho-tieu": {
         "ten": "Giá Hồ Tiêu",
-        "ngay_cap_nhat": "24/12/2026",
+        "ngay_cap_nhat": "25/12/2026",
         "du_lieu": [
             {
                 "nhom": "tieu",
                 "ten": "Hồ Tiêu Đắk Lắk",
-                "gia": 132000,
+                "gia": 132500,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
@@ -117,7 +117,7 @@
             {
                 "nhom": "tieu",
                 "ten": "Hồ Tiêu Lâm Đồng",
-                "gia": 132000,
+                "gia": 132500,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
@@ -181,7 +181,7 @@
     },
     "hat-dieu": {
         "ten": "Giá Hạt Điều",
-        "ngay_cap_nhat": "24/12/2026",
+        "ngay_cap_nhat": "25/12/2026",
         "du_lieu": [
             {
                 "nhom": "dieu",
@@ -271,7 +271,7 @@
     },
     "cao-su": {
         "ten": "Giá Cao Su",
-        "ngay_cap_nhat": "24/12/2026",
+        "ngay_cap_nhat": "25/12/2026",
         "du_lieu": [
             {
                 "nhom": "cao_su",
@@ -333,7 +333,7 @@
     },
     "cacao": {
         "ten": "Giá Cacao",
-        "ngay_cap_nhat": "24/12/2026",
+        "ngay_cap_nhat": "25/12/2026",
         "du_lieu": [
             {
                 "nhom": "cacao",
