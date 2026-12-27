@@ -1,40 +1,40 @@
 {
     "ca-phe": {
         "ten": "Giá Cà Phê",
-        "ngay_cap_nhat": "26/12/2026",
+        "ngay_cap_nhat": "27/12/2026",
         "du_lieu": [
             {
                 "nhom": "cafe",
                 "ten": "Cà phê Tây Nguyên",
-                "gia": 73950,
+                "gia": 74800,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "cafe",
                 "ten": "Cà phê Đắk Lắk",
-                "gia": 74200,
+                "gia": 75000,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "cafe",
                 "ten": "Cà phê Gia Lai",
-                "gia": 74000,
+                "gia": 74800,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "cafe",
                 "ten": "Cà phê Đắk Nông",
-                "gia": 74300,
+                "gia": 75000,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "cafe",
                 "ten": "Cà phê Lâm Đồng",
-                "gia": 73600,
+                "gia": 74600,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
@@ -84,7 +84,7 @@
     },
     "ho-tieu": {
         "ten": "Giá Hồ Tiêu",
-        "ngay_cap_nhat": "26/12/2026",
+        "ngay_cap_nhat": "27/12/2026",
         "du_lieu": [
             {
                 "nhom": "tieu",
@@ -96,7 +96,7 @@
             {
                 "nhom": "tieu",
                 "ten": "Hồ Tiêu Gia Lai",
-                "gia": 130500,
+                "gia": 131000,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
@@ -110,14 +110,14 @@
             {
                 "nhom": "tieu",
                 "ten": "Hồ Tiêu Bà Rịa - Vũng Tàu",
-                "gia": 131500,
+                "gia": 132000,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "tieu",
                 "ten": "Hồ Tiêu Lâm Đồng",
-                "gia": 132500,
+                "gia": 133000,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
@@ -181,7 +181,7 @@
     },
     "hat-dieu": {
         "ten": "Giá Hạt Điều",
-        "ngay_cap_nhat": "26/12/2026",
+        "ngay_cap_nhat": "27/12/2026",
         "du_lieu": [
             {
                 "nhom": "dieu",
@@ -271,7 +271,7 @@
     },
     "cao-su": {
         "ten": "Giá Cao Su",
-        "ngay_cap_nhat": "26/12/2026",
+        "ngay_cap_nhat": "27/12/2026",
         "du_lieu": [
             {
                 "nhom": "cao_su",
@@ -333,7 +333,7 @@
     },
     "cacao": {
         "ten": "Giá Cacao",
-        "ngay_cap_nhat": "26/12/2026",
+        "ngay_cap_nhat": "27/12/2026",
         "du_lieu": [
             {
                 "nhom": "cacao",
