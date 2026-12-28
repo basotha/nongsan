@@ -1,7 +1,7 @@
 {
     "ca-phe": {
         "ten": "Giá Cà Phê",
-        "ngay_cap_nhat": "27/12/2026",
+        "ngay_cap_nhat": "28/12/2026",
         "du_lieu": [
             {
                 "nhom": "cafe",
@@ -84,40 +84,40 @@
     },
     "ho-tieu": {
         "ten": "Giá Hồ Tiêu",
-        "ngay_cap_nhat": "27/12/2026",
+        "ngay_cap_nhat": "28/12/2026",
         "du_lieu": [
             {
                 "nhom": "tieu",
                 "ten": "Hồ Tiêu Đắk Lắk",
-                "gia": 132500,
+                "gia": 133000,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "tieu",
                 "ten": "Hồ Tiêu Gia Lai",
-                "gia": 131000,
-                "don_vi": "đ/kg",
-                "bien_dong": "equal"
-            },
-            {
-                "nhom": "tieu",
-                "ten": "Hồ Tiêu Bình Phước",
                 "gia": 131500,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "tieu",
-                "ten": "Hồ Tiêu Bà Rịa - Vũng Tàu",
+                "ten": "Hồ Tiêu Bình Phước",
                 "gia": 132000,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
             {
                 "nhom": "tieu",
+                "ten": "Hồ Tiêu Bà Rịa - Vũng Tàu",
+                "gia": 132500,
+                "don_vi": "đ/kg",
+                "bien_dong": "equal"
+            },
+            {
+                "nhom": "tieu",
                 "ten": "Hồ Tiêu Lâm Đồng",
-                "gia": 133000,
+                "gia": 134000,
                 "don_vi": "đ/kg",
                 "bien_dong": "equal"
             },
@@ -181,7 +181,7 @@
     },
     "hat-dieu": {
         "ten": "Giá Hạt Điều",
-        "ngay_cap_nhat": "27/12/2026",
+        "ngay_cap_nhat": "28/12/2026",
         "du_lieu": [
             {
                 "nhom": "dieu",
@@ -271,7 +271,7 @@
     },
     "cao-su": {
         "ten": "Giá Cao Su",
-        "ngay_cap_nhat": "27/12/2026",
+        "ngay_cap_nhat": "28/12/2026",
         "du_lieu": [
             {
                 "nhom": "cao_su",
@@ -333,7 +333,7 @@
     },
     "cacao": {
         "ten": "Giá Cacao",
-        "ngay_cap_nhat": "27/12/2026",
+        "ngay_cap_nhat": "28/12/2026",
         "du_lieu": [
             {
                 "nhom": "cacao",
